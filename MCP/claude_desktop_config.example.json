@@ -19,7 +19,7 @@
         "@modelcontextprotocol/server-filesystem",
         "ALLOWED_DIRECTORY"
       ],
-      "_note": "把上面 ALLOWED_DIRECTORY 替换成绝对路径，比如 macOS: /Users/yourname/Desktop/月球营档案  或  Windows: C:\\Users\\HongQiangChen\\Desktop\\月球营档案"
+      "_note": "把上面 ALLOWED_DIRECTORY 替换成绝对路径，比如 macOS: /Users/yourname/Desktop/月球营档案  或  Windows: C:\\Users\\yourname\\Desktop\\月球营档案"
     }
   }
 }
