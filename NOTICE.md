@@ -11,7 +11,7 @@ AI 夏令营公开教学内容，仅用于教育与教学目的。
 
 ## 二、关于 相关内容
 
-本课件由 CHQ · Future Center China 讲师Richard Chen独立编写并讲授。
+本课件由 CHQ 讲师Richard Chen独立编写并讲授。
 所引用的 CHQ 产品信息（如 GenAI platform、Open foundation model、CHQ Consulting AI 实践等）
 均来自 CHQ 公司公开发布的官方资料、白皮书、产品文档和新闻稿。
 
@@ -24,7 +24,7 @@ AI 夏令营公开教学内容，仅用于教育与教学目的。
 - CHQ 专有源代码或工程文档
 
 **讲师在本课件中表达的观点、见解、案例分析为个人专业判断**，
-不代表 CHQ 公司、CHQ Consulting 或 Future Center 的官方立场。
+不代表 CHQ 公司或 CHQ Consulting 的官方立场。
 
 ## 三、关于学生互动数据
 
