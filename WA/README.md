@@ -26,7 +26,7 @@ WA/
 
 ## ⏱ 优先级
 
-**今晚 / 7.1 不做**。Ch.13 CHQ 实践有 9 分钟，目前 GenAI platform 三件套讲解 + Future Center 大连介绍已经够用。
+**今晚 / 7.1 不做**。Ch.13 CHQ 实践有 9 分钟，目前 GenAI platform 三件套讲解 + CHQ 大连介绍已经够用。
 
 WA 演示留作：
 - Day 1 之后某天有时间再加
