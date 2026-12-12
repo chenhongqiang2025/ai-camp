@@ -1,30 +1,30 @@
 # 版权与免责声明
 
-© 2026 陳宏强 (Richard Chen) · 保留所有权利 · All Rights Reserved
+© 2026 Richard Chen (Richard Chen) · 保留所有权利 · All Rights Reserved
 
 ---
 
 ## 一、关于本课件
 
-本课件项目包含 2026 年 IBM × 大连高新园区
+本课件项目包含 2026 年 CHQ × 大连高新园区
 AI 夏令营公开教学内容，仅用于教育与教学目的。
 
-## 二、关于 IBM 相关内容
+## 二、关于 相关内容
 
-本课件由 IBM Consulting · FutureNow Center China 讲师陳宏强独立编写并讲授。
-所引用的 IBM 产品信息（如 watsonx、Granite、IBM Consulting AI 实践等）
-均来自 IBM 公司公开发布的官方资料、白皮书、产品文档和新闻稿。
+本课件由 CHQ · Future Center China 讲师Richard Chen独立编写并讲授。
+所引用的 CHQ 产品信息（如 GenAI platform、Open foundation model、CHQ Consulting AI 实践等）
+均来自 CHQ 公司公开发布的官方资料、白皮书、产品文档和新闻稿。
 
 **本课件不包含以下任何内容**：
 
-- IBM 客户机密信息
-- IBM 内部销售数据或商业方法论
-- IBM 未公开发布的产品 roadmap
-- IBM 内部沟通记录、邮件、会议纪要
-- IBM 专有源代码或工程文档
+- CHQ 客户机密信息
+- 内部销售数据或商业方法论
+- CHQ 未公开发布的产品 roadmap
+- 内部沟通记录、邮件、会议纪要
+- CHQ 专有源代码或工程文档
 
 **讲师在本课件中表达的观点、见解、案例分析为个人专业判断**，
-不代表 IBM 公司、IBM Consulting 或 FutureNow Center 的官方立场。
+不代表 CHQ 公司、CHQ Consulting 或 Future Center 的官方立场。
 
 ## 三、关于学生互动数据
 
@@ -55,7 +55,7 @@ AI 夏令营公开教学内容，仅用于教育与教学目的。
 ## 五、联系方式
 
 如对本课件内容有疑问、改进建议或授权咨询，
-请直接联系讲师本人邮箱：<hongqian@cn.ibm.com>
+请直接联系讲师本人邮箱：<richard.chen@chq.example>
 
 ## 六、第三方资源致谢
 
@@ -63,7 +63,7 @@ AI 夏令营公开教学内容，仅用于教育与教学目的。
 
 - [Reveal.js](https://revealjs.com/) — MIT License
 - [ECharts](https://echarts.apache.org/) — Apache 2.0 License
-- [IBM Plex Sans](https://www.ibm.com/plex/) — SIL OFL 1.1
+- [system sans] — SIL OFL 1.1
 - [qrcode.js](https://github.com/davidshimjs/qrcodejs) — MIT License
 
 特此致谢。

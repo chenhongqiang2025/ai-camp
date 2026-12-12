@@ -1,17 +1,17 @@
-# AI Camp 2026 · IBM × 大连高新园区
+# AI Camp 2026 · CHQ × 大连高新园区
 
 > **2026 校企合作 AI 夏令营 · 互动课件**
 
-© 2026 陳宏强 Richard Chen · 教学专用
+© 2026 Richard Chen · 教学专用
 
 ---
 
 ## 项目简介
 
-由 IBM Consulting · FutureNow Center China 与大连高新园区联合举办的 AI 夏令营，
+由 CHQ · Future Center China 与大连高新园区联合举办的 AI 夏令营，
 面向高校学生的生成式 AI 启蒙与互动教学课件。
 
-讲师：陳宏强 Richard Chen（IBM 生成式 AI 解决方案架构师）
+讲师：Richard Chen（CHQ 生成式 AI 解决方案架构师）
 开营：2026 年 7 月 1 日
 
 ## 内容主线
@@ -23,7 +23,7 @@ AI 发展简史 → 机器学习与神经网络 → NLP 演进 → ChatGPT 时�
             ↓
 RAG · 检索增强生成 → 本体论与知识图谱 → 力导图与关系推理
             ↓
-   MCP → Agent → A2A → IBM 的 AI 实践
+   MCP → Agent → A2A → 企业级 AI 实践
 ```
 
 每个核心章节均设计了学生互动环节，扫码即可参与。
@@ -43,8 +43,8 @@ https://chenhongqiang2025.github.io/ai-camp/
 - 静态托管：GitHub Pages
 - PPT 框架：Reveal.js
 - 可视化：ECharts（力导图）、tsParticles（粒子动效）
-- 字体：IBM Plex Sans SC / IBM Plex Mono
-- 配色：IBM Carbon Design System
+- 字体：Noto Sans SC / ui-monospace
+- 配色：CHQ Design System
 - 后端：零依赖（学生数据存浏览器 localStorage）
 
 ## 版权与免责

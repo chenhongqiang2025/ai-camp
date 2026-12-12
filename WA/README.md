@@ -1,15 +1,15 @@
-# WA · Watsonx Assistant 演示（Ch.13 · 你后期加）
+# WA · AI Assistant 演示（Ch.13 · 你后期加）
 
-> 占位目录。Richard 后期加 IBM Watsonx Assistant 真实案例（Ask Billing 同款）演示素材。
+> 占位目录。Richard 后期加 CHQ AI Assistant 真实案例（Ask Billing 同款）演示素材。
 
 ## 🎯 这里要放什么（Richard 你来填）
 
-- IBM Watsonx Assistant 的简化截图 / 录屏
+- CHQ AI Assistant 的简化截图 / 录屏
 - Ask Billing 项目脱敏的架构图
 - 测试对话（"客户问账单 → AI 回答 → 引用账单系统数据"）
-- 跟 ICA 的对比（ICA 是 chat layer；WA 是企业级 Conversational AI）
+- 跟 Delivery Platform 的对比（Delivery Platform 是 chat layer；WA 是企业级 Conversational AI）
 
-## 📦 建议结构（仿 ICA / KG）
+## 📦 建议结构（仿 Delivery Platform / KG）
 
 ```
 WA/
@@ -26,7 +26,7 @@ WA/
 
 ## ⏱ 优先级
 
-**今晚 / 7.1 不做**。Ch.13 IBM 实践有 9 分钟，目前 watsonx 三件套讲解 + FNC 大连介绍已经够用。
+**今晚 / 7.1 不做**。Ch.13 CHQ 实践有 9 分钟，目前 GenAI platform 三件套讲解 + Future Center 大连介绍已经够用。
 
 WA 演示留作：
 - Day 1 之后某天有时间再加
@@ -34,6 +34,6 @@ WA 演示留作：
 
 ## 🔗 参考资源
 
-- IBM Watsonx Assistant 产品页：<https://www.ibm.com/products/watsonx-assistant>
-- 学员可以课后自己注册 Free tier 试：<https://www.ibm.com/products/watsonx-assistant/pricing>（如有）
-- Ask Billing 是你自己的真实生产案例 —— 内部资料请按 IBM 公开口径脱敏
+- CHQ AI Assistant 产品页：<# platform-assistant>
+- 学员可以课后自己注册 Free tier 试：<# platform-assistant/pricing>（如有）
+- Ask Billing 是你自己的真实生产案例 —— 内部资料请按公开口径脱敏

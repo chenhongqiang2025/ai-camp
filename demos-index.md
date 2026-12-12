@@ -8,20 +8,20 @@
 
 | 章节 | 演示目录 | 主推荐工具 | 状态 |
 |---|---|---|---|
-| Ch.07 RAG | `ICA/` | IBM Consulting Advantage | ✅ Richard 已做 |
+| Ch.07 RAG | `Delivery Platform/` | Delivery Platform | ✅ Richard 已做 |
 | Ch.07 深入 | `NLP/similarity-demo.html` | 三算法可视化（余弦/欧氏/点积）· 拖动+切换 | ✅ 我做完 |
 | Ch.08 KG | `KG/` | 课件内置 + Neo4j AuraDB 备用 | ✅ 我做完 |
 | Ch.08/01 本体论 | `Ontology/` | WebProtégé + 本地兜底 HTML | ✅ 我做完 |
 | Ch.10 MCP | `MCP/` | Claude Desktop + filesystem-server | ✅ 我做完 |
 | Ch.11 Agent | `Agent/` | Coze.cn | ✅ 我做完 |
 | Ch.12 A2A | `A2A/` | 本地静态 HTML demo | ✅ 我做完 |
-| Ch.13 IBM | `WA/` | Watsonx Assistant + Ask Billing | ⏸ 你后期加 |
+| Ch.13 企业 | `WA/` | AI Assistant + Ask Billing | ⏸ 你后期加 |
 
 ## 🎯 现场使用顺序（按课件章节）
 
 | 时段 | 章节 | 演示 | 主操作文件 |
 |---|---|---|---|
-| ~10:08-10:28 | Ch.07 RAG | ICA + 月球营 docx | `ICA/提问演示.xlsx` |
+| ~10:08-10:28 | Ch.07 RAG | Delivery Platform + 月球营 docx | `Delivery Platform/提问演示.xlsx` |
 | ~10:40-10:57 | Ch.08 KG | 课件内置 + 兜底 JSON | `KG/seed-students.json` |
 | 同上扩展 | Ch.08/01 本体 | WebProtégé / 兜底 HTML | `Ontology/ontology-visualization.html` |
 | ~11:08-11:16 | Ch.10 MCP | Claude Desktop + filesystem | `MCP/test-prompts.md` |
@@ -30,7 +30,7 @@
 
 ## ⚠️ 课前必做（按这个顺序勾完才能上场）
 
-- [ ] **ICA** —— 上传月球营 docx 到"RAG演示用-2026" Collection；测 4 组对比 Q&A
+- [ ] **Delivery Platform** —— 上传月球营 docx 到"RAG演示用-2026" Collection；测 4 组对比 Q&A
 - [ ] **KG** —— 把 `KG/seed-students.json` 导入 admin localStorage 兜底
 - [ ] **MCP** —— Claude Desktop 装好，filesystem config 配上，月球营档案文件夹建好；P1-P3 各跑一遍
 - [ ] **Agent** —— Coze.cn 上建好"月球营报名顾问" Bot，3 个工具配好，P1 测过

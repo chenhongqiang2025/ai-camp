@@ -4,16 +4,12 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>AI Camp 2026 · 登记入口</title>
-<meta name="description" content="2026 IBM × 大连高新园区 AI 夏令营 · 参与登记入口 · 欢迎学生 · 行业朋友 · 观察者" />
+<meta name="description" content="2026 CHQ × 大连高新园区 AI 夏令营 · 参与登记入口 · 欢迎学生 · 行业朋友 · 观察者" />
 <meta name="theme-color" content="#0b0b0c" />
 
 <script src="./teacher-auth.js" defer></script>
 <!-- Fonts via jsdelivr CDN -->
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/500.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-sc@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-sc@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-sc@5/600.css">
@@ -34,8 +30,8 @@
     --success: #42be65;
     --danger: #fa4d56;
     --warning: #f1c21b;
-    --font-zh: 'IBM Plex Sans', 'Noto Sans SC', system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
-    --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+    --font-zh: 'system sans', 'Noto Sans SC', system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    --font-mono: 'ui-monospace', ui-monospace, Consolas, monospace;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { min-height: 100%; background: var(--bg-0); color: var(--text); font-family: var(--font-zh); -webkit-font-smoothing: antialiased; }
@@ -143,7 +139,7 @@
 <header class="topbar">
   <div class="brand">
     <span class="dot"></span>
-    <span><b>AI Camp 2026</b> · IBM × 大连高新园区</span>
+    <span><b>AI Camp 2026</b> · CHQ × 大连高新园区</span>
   </div>
   <a href="./">← 返回主页</a>
 </header>
@@ -155,25 +151,25 @@
 </main>
 
 <footer>
-  © 2026 陳宏强 Richard Chen · 教学专用 · <b>FNC 大连</b>
+  © 2026 Richard Chen · 教学专用 · <b>Future Center 大连</b>
 </footer>
 
 <script>
 /* =================================================================
    AI Camp · 学生入口
-   - 30 个预生成访问码 fnc-001 ... fnc-030 + 教师码 teacher-2026
+   - 30 个预生成访问码 chq-001 ... chq-030 + 教师码 teacher-2026
    - 二段表单：码 → 个人信息
    - 数据存 localStorage（零后端）
    - 提交后跳转到课件
    ================================================================= */
 
-const STORE_KEY = 'fnc_camp_student_v1';
-const KB_KEY    = 'fnc_camp_kb_v1';   // 本机已提交过的学生集合（用于 RAG 互动）
+const STORE_KEY = 'chq_camp_student_v1';
+const KB_KEY    = 'chq_camp_kb_v1';   // 本机已提交过的学生集合（用于 RAG 互动）
 
 // Valid codes: 30 student + 1 teacher
 const VALID_CODES = (function() {
   const list = ['TEACHER-2026'];
-  for (let i = 1; i <= 30; i++) list.push('FNC-' + String(i).padStart(3, '0'));
+  for (let i = 1; i <= 30; i++) list.push('Future Center-' + String(i).padStart(3, '0'));
   return list;
 })();
 
@@ -254,10 +250,10 @@ function renderCode() {
   card.innerHTML = `
     <div class="badge"><span class="dot2"></span>欢迎登记 · 可选</div>
     <h1>AI 夏令营 2026 · 登记入口</h1>
-    <p class="desc">请输入讲师发给你的<b>访问码</b>·形如 <code style="background:var(--bg-3);padding:1px 6px;border-radius:3px;font-family:var(--font-mono);">FNC-001</code>·登记<b>非必须</b>·欢迎学生 · 行业朋友 · 观察者。</p>
+    <p class="desc">请输入讲师发给你的<b>访问码</b>·形如 <code style="background:var(--bg-3);padding:1px 6px;border-radius:3px;font-family:var(--font-mono);">Future Center-001</code>·登记<b>非必须</b>·欢迎学生 · 行业朋友 · 观察者。</p>
     <div class="field">
       <label>访问码</label>
-      <input id="codeInput" class="uppercase" placeholder="FNC-XXX" autocomplete="off" maxlength="16" />
+      <input id="codeInput" class="uppercase" placeholder="Future Center-XXX" autocomplete="off" maxlength="16" />
       <div id="codeErr" class="err">访问码无效。请确认输入正确（不区分大小写）。</div>
     </div>
     <div class="btn-row">
@@ -429,7 +425,7 @@ function renderSuccess(s) {
   const mailBtn = document.getElementById('fMailto');
   if (mailBtn) {
     mailBtn.addEventListener('click', () => {
-      const TEACHER_MAIL = 'hongqian@cn.ibm.com';
+      const TEACHER_MAIL = 'richard.chen@chq.example';
       const subject = 'AI Camp 登记 · ' + (s.name || '');
       const interests = (s.interests || []).join('、');
       const bodyLines = [
@@ -488,9 +484,9 @@ function renderImportMode() {
 
     <div class="field">
       <label>粘贴学生 JSON（一行一个）<span class="hint">从微信群复制即可</span></label>
-      <textarea id="impText" placeholder='{"code":"FNC-001","name":"张三","college":"计算机学院","interests":["机器学习","RAG"],"bio":"..."}
-{"code":"FNC-002","name":"李四","college":"软件学院","interests":["知识图谱"],"bio":"..."}
-{"code":"FNC-003","name":"王五","college":"管理学院","interests":["产品设计","大模型"],"bio":"..."}' style="min-height:180px;font-family:var(--font-mono);font-size:12px;line-height:1.5;"></textarea>
+      <textarea id="impText" placeholder='{"code":"Future Center-001","name":"张三","college":"计算机学院","interests":["机器学习","RAG"],"bio":"..."}
+{"code":"Future Center-002","name":"李四","college":"软件学院","interests":["知识图谱"],"bio":"..."}
+{"code":"Future Center-003","name":"王五","college":"管理学院","interests":["产品设计","大模型"],"bio":"..."}' style="min-height:180px;font-family:var(--font-mono);font-size:12px;line-height:1.5;"></textarea>
       <div id="impErr" class="err">解析失败 · 检查 JSON 格式</div>
     </div>
 

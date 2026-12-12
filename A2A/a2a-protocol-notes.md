@@ -127,6 +127,6 @@ Agent 之间发现对方能做什么的协议握手。一个 Agent 可以发 `di
 ## 现状（2026 中）
 
 - Google ADK、Salesforce、LangChain 等已宣布支持
-- IBM watsonx 在跟进
+- 企业 GenAI platform 在跟进
 - 真实生产用例仍少 —— **演示意义大于实战意义**
 - 启蒙课让学员知道"这个生态正在长"就够了

@@ -19,7 +19,7 @@
   'use strict';
 
   // ==== 单一密码常量 · Richard 更新只改这里 ====
-  const TEACHER_PASS = 'richard-fnc-2026';
+  const TEACHER_PASS = 'richard-chq-2026';
 
   // localStorage key（与 index.html 早期版本兼容）
   const KEY = 'ai_camp_teacher_unlock_v1';
