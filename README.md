@@ -8,7 +8,7 @@
 
 ## 项目简介
 
-由 CHQ · Future Center China 与大连高新园区联合举办的 AI 夏令营，
+由 CHQ 与大连高新园区联合举办的 AI 夏令营，
 面向高校学生的生成式 AI 启蒙与互动教学课件。
 
 讲师：Richard Chen（CHQ 生成式 AI 解决方案架构师）
