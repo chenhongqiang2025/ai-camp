@@ -151,7 +151,7 @@
 </main>
 
 <footer>
-  © 2026 Richard Chen · 教学专用 · <b>Future Center 大连</b>
+  © 2026 Richard Chen · 教学专用 · <b>CHQ 大连</b>
 </footer>
 
 <script>
@@ -169,7 +169,7 @@ const KB_KEY    = 'chq_camp_kb_v1';   // 本机已提交过的学生集合（用
 // Valid codes: 30 student + 1 teacher
 const VALID_CODES = (function() {
   const list = ['TEACHER-2026'];
-  for (let i = 1; i <= 30; i++) list.push('Future Center-' + String(i).padStart(3, '0'));
+  for (let i = 1; i <= 30; i++) list.push('CHQ-' + String(i).padStart(3, '0'));
   return list;
 })();
 
@@ -250,10 +250,10 @@ function renderCode() {
   card.innerHTML = `
     <div class="badge"><span class="dot2"></span>欢迎登记 · 可选</div>
     <h1>AI 夏令营 2026 · 登记入口</h1>
-    <p class="desc">请输入讲师发给你的<b>访问码</b>·形如 <code style="background:var(--bg-3);padding:1px 6px;border-radius:3px;font-family:var(--font-mono);">Future Center-001</code>·登记<b>非必须</b>·欢迎学生 · 行业朋友 · 观察者。</p>
+    <p class="desc">请输入讲师发给你的<b>访问码</b>·形如 <code style="background:var(--bg-3);padding:1px 6px;border-radius:3px;font-family:var(--font-mono);">CHQ-001</code>·登记<b>非必须</b>·欢迎学生 · 行业朋友 · 观察者。</p>
     <div class="field">
       <label>访问码</label>
-      <input id="codeInput" class="uppercase" placeholder="Future Center-XXX" autocomplete="off" maxlength="16" />
+      <input id="codeInput" class="uppercase" placeholder="CHQ-XXX" autocomplete="off" maxlength="16" />
       <div id="codeErr" class="err">访问码无效。请确认输入正确（不区分大小写）。</div>
     </div>
     <div class="btn-row">
@@ -484,9 +484,9 @@ function renderImportMode() {
 
     <div class="field">
       <label>粘贴学生 JSON（一行一个）<span class="hint">从微信群复制即可</span></label>
-      <textarea id="impText" placeholder='{"code":"Future Center-001","name":"张三","college":"计算机学院","interests":["机器学习","RAG"],"bio":"..."}
-{"code":"Future Center-002","name":"李四","college":"软件学院","interests":["知识图谱"],"bio":"..."}
-{"code":"Future Center-003","name":"王五","college":"管理学院","interests":["产品设计","大模型"],"bio":"..."}' style="min-height:180px;font-family:var(--font-mono);font-size:12px;line-height:1.5;"></textarea>
+      <textarea id="impText" placeholder='{"code":"CHQ-001","name":"张三","college":"计算机学院","interests":["机器学习","RAG"],"bio":"..."}
+{"code":"CHQ-002","name":"李四","college":"软件学院","interests":["知识图谱"],"bio":"..."}
+{"code":"CHQ-003","name":"王五","college":"管理学院","interests":["产品设计","大模型"],"bio":"..."}' style="min-height:180px;font-family:var(--font-mono);font-size:12px;line-height:1.5;"></textarea>
       <div id="impErr" class="err">解析失败 · 检查 JSON 格式</div>
     </div>
 
