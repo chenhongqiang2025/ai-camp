@@ -139,9 +139,9 @@
       <div class="title">广播 · 让学员进 enroll</div>
       <div class="sub">1 分钟 · 播 URL + 访问码 + 微信群话术</div>
 
-      <div class="code-badge" onclick="copyText('Future Center-001', '已复制访问码 Future Center-001')">
+      <div class="code-badge" onclick="copyText('CHQ-001', '已复制访问码 CHQ-001')">
         <div class="lbl">SHARED ACCESS CODE · 全班一个码</div>
-        <div class="val">Future Center-001</div>
+        <div class="val">CHQ-001</div>
         <div class="hint">点击复制</div>
       </div>
 
@@ -156,7 +156,7 @@
       <div style="color:var(--text-faint);font-family:var(--mono);font-size:10.5px;line-height:1.7;">
         <b style="color:var(--text-dim);">学员看到：</b><br>
         1. 微信群里复制 URL → 手机浏览器打开<br>
-        2. 输访问码 Future Center-001<br>
+        2. 输访问码 CHQ-001<br>
         3. 填姓名 / 学院 / 兴趣 / 简介<br>
         4. <b style="color:var(--accent-2);">点大蓝色按钮"复制我的信息"</b><br>
         5. 切微信 → 长按粘贴到本群 → 发送
@@ -169,7 +169,7 @@
       <div class="title">粘贴 & 导入</div>
       <div class="sub">2 分钟 · 微信群 Ctrl+A 复制 → 粘贴 → 一键导入</div>
 
-      <textarea id="pasteArea" class="paste" placeholder='粘贴从微信群 Ctrl+A 复制的全部学员消息 · 支持一行一个 JSON · 或整段乱贴（会自动解析）&#10;&#10;例：&#10;{"code":"Future Center-001","name":"张三","college":"计算机学院","interests":["机器学习","RAG"],"bio":"..."}&#10;{"code":"Future Center-001","name":"李四","college":"软件学院","interests":["知识图谱"],"bio":"..."}'></textarea>
+      <textarea id="pasteArea" class="paste" placeholder='粘贴从微信群 Ctrl+A 复制的全部学员消息 · 支持一行一个 JSON · 或整段乱贴（会自动解析）&#10;&#10;例：&#10;{"code":"CHQ-001","name":"张三","college":"计算机学院","interests":["机器学习","RAG"],"bio":"..."}&#10;{"code":"CHQ-001","name":"李四","college":"软件学院","interests":["知识图谱"],"bio":"..."}'></textarea>
 
       <div id="parseStatus" class="parse-status idle">
         <span>粘贴后自动解析 · 显示可导入学员数</span>
@@ -218,7 +218,7 @@
 <script>
 const KB_KEY = 'chq_camp_kb_v1';
 const BASE_URL = 'https://chenhongqiang2025.github.io/ai-camp';
-const ACCESS_CODE = 'Future Center-001';
+const ACCESS_CODE = 'CHQ-001';
 
 const DEMO_STUDENTS = [
   { code:'DEMO-A1', name:'张明远', college:'计算机学院',   interests:['机器学习','RAG','大模型'],            bio:'月球营编号 M-2099-01 · 关注 RAG 系统在月面基站的低延迟部署。', submittedAt:'2026-07-01T09:15:00', submitted:true },
@@ -253,7 +253,7 @@ function copyText(text, msg) {
 /* ================== Step 1 · WeChat blast ================== */
 function copyWeChatBlast() {
   const tpl =
-`📢 2026 CHQ Future Center 青年人才训练营 · Day 1
+`📢 2026 CHQ 青年人才训练营 · Day 1
 
 【报名 4 步走 · 请 2 分钟内完成】
 
